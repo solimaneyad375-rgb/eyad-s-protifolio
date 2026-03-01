@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eyad Soliman | AI Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#0B0F19;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Animated Gradient */
+body::before{
+    content:"";
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:linear-gradient(45deg,#7C3AED,#A855F7);
+    filter:blur(200px);
+    top:-200px;
+    left:-200px;
+    z-index:-1;
+    animation:move 12s infinite alternate ease-in-out;
+}
+
+@keyframes move{
+    0%{transform:translate(0,0);}
+    100%{transform:translate(250px,200px);}
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    right:0;
+    padding:20px 50px;
+    z-index:1000;
+}
+
+nav a{
+    margin-left:25px;
+    color:#A855F7;
+    font-size:22px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    transform:scale(1.2);
+}
+
+section{
+    padding:120px 10%;
+    text-align:center;
+}
+
+/* HERO */
+.hero img{
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #A855F7;
+    margin-bottom:30px;
+    box-shadow:0 0 40px rgba(168,85,247,0.6);
+}
+
+.hero h1{
+    font-size:56px;
+    font-weight:800;
+}
+
+.hero h2{
+    font-size:28px;
+    color:#A855F7;
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    color:#aaa;
+    line-height:1.8;
+}
+
+/* ABOUT */
+.about h2,
+.skills h2,
+.contact h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    font-size:20px;
+    color:#aaa;
+    line-height:1.9;
+}
+
+/* SKILLS */
+.skill-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:35px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(168,85,247,0.4);
+}
+
+.card h3{
+    color:#A855F7;
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card ul li{
+    margin:12px 0;
+    font-size:18px;
+    color:#ccc;
+}
+
+/* CONTACT */
+.contact a{
+    display:block;
+    margin:20px 0;
+    font-size:24px;
+    font-weight:600;
+    color:#A855F7;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#777;
+}
+
+/* Scroll Animation */
+.hidden{
+    opacity:0;
+    transform:translateY(60px);
+    transition:all 1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<a href="#about"><i class="fa-solid fa-user"></i></a>
+<a href="#skills"><i class="fa-solid fa-code"></i></a>
+<a href="#contact"><i class="fa-solid fa-envelope"></i></a>
+</nav>
+
+<!-- HERO -->
+<section class="hero hidden">
+<img src="profile.jpg" alt="Eyad Soliman">
+<h1>Eyad Soliman</h1>
+<h2>AI Engineer</h2>
+<p>
+AI & Machine Learning developer focused on building real-world, data-driven AI systems.
+Transforming raw data into meaningful insights and scalable intelligent solutions.
+</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about hidden" id="about">
+<h2>About Me</h2>
+<p>
+Junior Data Science & Machine Learning Engineer specializing in Data-Driven AI Systems.
+I build, train, and optimize machine learning models using Python and modern AI frameworks.
+Passionate about solving complex analytical problems and creating impactful intelligent systems.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills hidden" id="skills">
+<h2>Skills</h2>
+
+<div class="skill-grid">
+
+<div class="card">
+<h3>AI & ML Tools</h3>
+<ul>
+<li>Python</li>
+<li>NumPy</li>
+<li>Pandas</li>
+<li>Scikit-learn</li>
+<li>TensorFlow</li>
+<li>PyTorch</li>
+<li>OpenCV</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Data & Visualization</h3>
+<ul>
+<li>Matplotlib</li>
+<li>Seaborn</li>
+<li>Jupyter Notebook</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Development & Workflow</h3>
+<ul>
+<li>Git</li>
+<li>GitHub</li>
+<li>VS Code</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>C#</li>
+<li>C++</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact hidden" id="contact">
+<h2>Contact</h2>
+
+<a href="mailto:solimaneyad375@gmail.com">
+📧 solimaneyad375@gmail.com
+</a>
+
+<a href="https://www.linkedin.com/in/eyad-soliman" target="_blank">
+💼 linkedin.com/in/eyad-soliman
+</a>
+
+<a href="https://github.com/solimaneyad375-rgb" target="_blank">
+💻 github.com/solimaneyad375-rgb
+</a>
+
+</section>
+
+<footer>
+© 2026 Eyad Soliman | AI Engineer
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".hidden").forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
